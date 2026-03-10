@@ -46,6 +46,7 @@ namespace AkademikADOApp
                 if (conn != null && conn.State == ConnectionState.Open)
                 {
                     conn.Close();
+                    lblStatus.Text = "Status : Database Disconnected";
                 }
             }
         }
