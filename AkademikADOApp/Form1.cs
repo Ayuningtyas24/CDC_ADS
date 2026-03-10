@@ -12,6 +12,7 @@ namespace AkademikADOApp
 {
     public partial class Form1 : Form
     {
+        string connectionString = "Data Source=AYUNINGTYAS\\AYUNINGTYAS;Initial Catalog=AkademikDB;Integrated Security=True";
         public Form1()
         {
             InitializeComponent();
