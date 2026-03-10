@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -13,6 +14,8 @@ namespace AkademikADOApp
     public partial class Form1 : Form
     {
         string connectionString = "Data Source=AYUNINGTYAS\\AYUNINGTYAS;Initial Catalog=AkademikDB;Integrated Security=True";
+
+        SqlConnection conn;
         public Form1()
         {
             InitializeComponent();
