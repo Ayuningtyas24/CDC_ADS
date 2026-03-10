@@ -25,7 +25,7 @@ namespace AkademikADOApp
         {
             try
             {
-                conn = new SqlConnection(connString);
+                conn = new SqlConnection(connectionString);
 
                 conn.Open();
 
