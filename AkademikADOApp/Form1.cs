@@ -55,6 +55,9 @@ namespace AkademikADOApp
                 }
 
             }
-        }
+            catch (Exception ex)
+            {
+                
+            }
     }
 }
