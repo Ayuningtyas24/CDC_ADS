@@ -34,7 +34,7 @@ namespace AkademikADOApp
                 MessageBox.Show("Koneksi ke database berhasil!");
             }
             catch (Exception ex)
-            { 
+            {
                 MessageBox.Show("Koneksi gagal: " + ex.Message);
             }
         }
@@ -51,7 +51,7 @@ namespace AkademikADOApp
                 }
                 else
                 {
-                    MessageBox.Show();
+                    MessageBox.Show("Koneksi sudah dalam keadaan tertutup.");
                 }
 
             }
@@ -59,5 +59,6 @@ namespace AkademikADOApp
             {
                 MessageBox.Show("Gagal memutus koneksi: " + ex.Message);
             }
+        }
     }
 }
